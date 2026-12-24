@@ -1,0 +1,50 @@
+// Bootstrap 5 theme overrides — Safaat Marka Group.
+// Edit theme variables here, then run `php artisan theme:css` (or `composer css`)
+// to compile into public/css/bootstrap.min.css.
+
+// ---------------------------------------------------------------------------
+// Brand tokens (customize these to match your brand palette)
+// ---------------------------------------------------------------------------
+$primary: #0E52A5;
+$secondary: #64748b;
+
+// ---------------------------------------------------------------------------
+// Modern base (Bootstrap variable overrides)
+// ---------------------------------------------------------------------------
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+$headings-font-weight: 650;
+
+$body-bg: #f6f8fb;
+$body-color: #22304f;
+
+$border-radius: 0.625rem;
+$border-radius-sm: 0.5rem;
+$border-radius-lg: 0.875rem;
+$border-radius-xl: 1.25rem;
+
+$btn-border-radius: 0.625rem;
+$btn-font-weight: 600;
+$input-border-radius: 0.625rem;
+
+$card-border-radius: 1rem;
+$card-border-color: rgba(14, 82, 165, 0.08);
+$card-cap-bg: var(--bs-body-bg);
+
+$table-striped-bg-factor: 0;
+$table-hover-bg-factor: 0.03;
+
+$pagination-border-radius: 0.5rem;
+$form-label-font-weight: 600;
+$form-label-color: #41506b;
+
+@import "bootstrap";
+
+// ---------------------------------------------------------------------------
+// Custom base styles
+// ---------------------------------------------------------------------------
+body {
+    background-color: $body-bg;
+    color: $body-color;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
