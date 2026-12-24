@@ -37,8 +37,8 @@ cp "$TMP_DIR/.env.example" "$TMP_DIR/.env"
         "APP_ENV=local" => "APP_ENV=production",
         "APP_DEBUG=true" => "APP_DEBUG=false",
         "DB_HOST=127.0.0.1" => "DB_HOST=localhost",
-        "DB_DATABASE=safaatmarkagroup" => "DB_DATABASE=marb9133_main",
-        "DB_USERNAME=root" => "DB_USERNAME=marb9133_root",
+        "DB_DATABASE=safaatmarkagroup" => "DB_DATABASE=safp3723_main",
+        "DB_USERNAME=root" => "DB_USERNAME=safp3723_root",
         "DB_PASSWORD=" => "DB_PASSWORD=\"123!@#qweasdZXC\"",
     ];
 
